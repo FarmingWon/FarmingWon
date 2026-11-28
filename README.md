@@ -14,16 +14,16 @@ My research interests include **Semantic Table Interpretation, Representation Le
 ## 📚 Representative Publications
 
 - **Table-Guided Hyperspherical Diffusion for Preserving Semantic Dependencies in Column Type Annotation**  
-  *ACM CIKM 2026 — Full Research Paper, Oral Presentation*
+  *ACM CIKM 2026 — Full Research Paper, Oral Presentation* | [Paper](https://doi.org/10.1145/3799682.3840806)
 
 - **Taxonomy-Guided Contrastive Learning with Competency-Calibrated Graphs for Job Recommendation**  
-  *ACM CIKM 2026*
+  *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839994)
 
 - **Cross-Modal Attribute Consistency Verification for E-Commerce Products via Relational Graph Embedding**  
-  *ACM CIKM 2026*
+  *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839936)
 
 - **GreenAccounter: A Toolkit for Carbon-Aware Orchestration of Deep Learning Workloads in Geo-Distributed Clouds**  
-  *SoftwareX, (2026)*
+  *SoftwareX, 2026* | [Paper](https://doi.org/10.1016/j.softx.2026.102550)
 
 ---
 <!--![github-profile](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FarmingWon&theme=vue)-->
