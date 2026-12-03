@@ -13,8 +13,11 @@ My research interests include **Semantic Table Interpretation, Representation Le
 
 ## 📚 Representative Publications
 
+- **Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection**  
+  *AAAI 2027 — Main Technical Track (Acceptance Rate: 13.19%)*
+
 - **Table-Guided Hyperspherical Diffusion for Preserving Semantic Dependencies in Column Type Annotation**  
-  *ACM CIKM 2026 — Full Research Paper, Oral Presentation* | [Paper](https://doi.org/10.1145/3799682.3840806)
+  *ACM CIKM 2026 — Full Research Paper, Oral Presentation (Oral Selection Rate: 15.2%)* | [Paper](https://doi.org/10.1145/3799682.3840806)
 
 - **Taxonomy-Guided Contrastive Learning with Competency-Calibrated Graphs for Job Recommendation**  
   *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839994)
