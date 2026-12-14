@@ -1,5 +1,5 @@
 [![mail](https://img.shields.io/badge/thsdnjstjr1@gmail.com-EA4335?style=round-square&logo=Gmail&logoColor=white)](mailto:thsdnjstjr1@gmail.com)
-[![resume](https://img.shields.io/badge/Wonseok's_resume-47766a?style=round-square&logo=Notion)](https://drive.google.com/file/d/1r_TNNrRq91TIeZ_J8yMstyOYlF64Xn_G/view?usp=sharing)
+[![resume](https://img.shields.io/badge/Wonseok's_resume-47766a?style=round-square&logo=Notion)](https://drive.google.com/file/d/1r_TNNrRq91TIeZ_J8yMstyOYlF64Xn_G/view?usp=drive_link)
 
 👋 Hi, I'm Wonseok Son
 
