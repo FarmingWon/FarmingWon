@@ -14,19 +14,19 @@ My research interests include **Semantic Table Interpretation, Representation Le
 ## 📚 Representative Publications
 
 - **Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection**  
-  *AAAI 2027 — Main Technical Track (Acceptance Rate: 13.19%)*
+  *AAAI 2027 — Main Technical Track (Acceptance Rate: 13.19%)* <!--[Paper]()--> [Code](https://github.com/datascience-labs/HSG)
 
 - **Table-Guided Hyperspherical Diffusion for Preserving Semantic Dependencies in Column Type Annotation**  
-  *ACM CIKM 2026 — Full Research Paper, Oral Presentation (Oral Selection Rate: 15.2%)* | [Paper](https://doi.org/10.1145/3799682.3840806)
+  *ACM CIKM 2026 — Full Research Paper, Oral Presentation (Oral Selection Rate: 15.2%)* | [Paper](https://doi.org/10.1145/3799682.3840806) [Code](https://github.com/datascience-labs/SphereTab)
 
 - **Taxonomy-Guided Contrastive Learning with Competency-Calibrated Graphs for Job Recommendation**  
-  *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839994)
+  *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839994) [Code](https://github.com/datascience-labs/TaxoCal)
 
 - **Cross-Modal Attribute Consistency Verification for E-Commerce Products via Relational Graph Embedding**  
   *ACM CIKM 2026 — Short Research Paper* | [Paper](https://doi.org/10.1145/3799682.3839936)
 
 - **GreenAccounter: A Toolkit for Carbon-Aware Orchestration of Deep Learning Workloads in Geo-Distributed Clouds**  
-  *SoftwareX, 2026* | [Paper](https://doi.org/10.1016/j.softx.2026.102550)
+  *SoftwareX, 2026* | [Paper](https://doi.org/10.1016/j.softx.2026.102550) [Code](https://github.com/datascience-labs/GreenAccounter)
 
 ---
 <!--![github-profile](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FarmingWon&theme=vue)-->
